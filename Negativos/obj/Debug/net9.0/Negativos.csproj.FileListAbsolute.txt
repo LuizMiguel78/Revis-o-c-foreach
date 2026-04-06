@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\bin\Debug\net9.0\Negativos.exe
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\bin\Debug\net9.0\Negativos.deps.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\bin\Debug\net9.0\Negativos.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\bin\Debug\net9.0\Negativos.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\bin\Debug\net9.0\Negativos.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\refint\Negativos.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\Negativos.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Negativos\obj\Debug\net9.0\ref\Negativos.dll

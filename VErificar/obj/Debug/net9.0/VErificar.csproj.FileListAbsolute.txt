@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\bin\Debug\net9.0\VErificar.exe
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\bin\Debug\net9.0\VErificar.deps.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\bin\Debug\net9.0\VErificar.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\bin\Debug\net9.0\VErificar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\bin\Debug\net9.0\VErificar.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\refint\VErificar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\VErificar.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\VErificar\obj\Debug\net9.0\ref\VErificar.dll

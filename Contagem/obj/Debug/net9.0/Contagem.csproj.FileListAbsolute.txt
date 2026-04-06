@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\bin\Debug\net9.0\Contagem.exe
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\bin\Debug\net9.0\Contagem.deps.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\bin\Debug\net9.0\Contagem.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\bin\Debug\net9.0\Contagem.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\bin\Debug\net9.0\Contagem.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\refint\Contagem.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\Contagem.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Contagem\obj\Debug\net9.0\ref\Contagem.dll

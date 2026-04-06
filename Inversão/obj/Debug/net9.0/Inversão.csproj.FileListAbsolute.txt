@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\bin\Debug\net9.0\Inversão.exe
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\bin\Debug\net9.0\Inversão.deps.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\bin\Debug\net9.0\Inversão.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\bin\Debug\net9.0\Inversão.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\bin\Debug\net9.0\Inversão.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\refint\Inversão.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\Inversão.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\Inversão\obj\Debug\net9.0\ref\Inversão.dll

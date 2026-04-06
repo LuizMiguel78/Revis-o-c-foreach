@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\bin\Debug\net9.0\par e ímpar.exe
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\bin\Debug\net9.0\par e ímpar.deps.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\bin\Debug\net9.0\par e ímpar.runtimeconfig.json
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\bin\Debug\net9.0\par e ímpar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\bin\Debug\net9.0\par e ímpar.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.AssemblyInfo.cs
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\refint\par e ímpar.dll
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.pdb
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\par e ímpar.genruntimeconfig.cache
+C:\Users\tarde.cetafest\source\repos\Lista Nomes\par e ímpar\obj\Debug\net9.0\ref\par e ímpar.dll
